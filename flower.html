@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #p{
+            width: 600px;
+            height: 600px;
+            background-color: red;
+            position: relative;
+        }
+        .common{
+            height: 300px;
+            width: 300px;
+            position: absolute;
+        }
+        .blue{
+            background-color: blue;
+            border-top-right-radius: 300px;
+            border-bottom-left-radius: 300px;
+            bottom: 0px;
+            right: 0px;
+        }
+        .green{
+            background-color: green;
+            bottom: 0px;
+            border-top-left-radius: 300px;
+            border-bottom-right-radius: 300px;
+        }
+        .yellow{
+            background-color: yellowgreen;
+            top: 0px;
+            right: 0px;
+           border-bottom-right-radius: 300px;
+           border-top-left-radius: 300px;
+
+        }
+        .voilet{
+            background-color: lawngreen;
+            border-bottom-left-radius: 300px;
+            border-top-right-radius: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div id="p">
+          <div class="common blue"></div>
+          <div class="common green"></div>
+          <div class="common yellow"></div>
+          <div class="common voilet"></div>
+    </div>
+</body>
+</html>
